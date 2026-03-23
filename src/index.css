@@ -1,0 +1,31 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav{
+  background-color: purple;
+  color: whitesmoke;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.header{
+  background: url(assets/Flutter-feature.png);
+  background-size: cover;
+  height: 100vh;
+}
+
+.vid{
+  width: 200px;
+  margin: 50px;
+}
